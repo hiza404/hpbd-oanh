@@ -50,7 +50,7 @@ window.DLOVE_TEMPLATES = [
       ],
       "letter": {
         "text": "祝你生日快乐🎂🎈🎁！\n\nChúc mừng Oanh chính thức 18 tuổiiiiiii nhaaa,chúc oăn bước sang tuổi mới với thật nhiều niềm vui,may mắnn và những điều tốt đẹp nhấtt.Sang một chương mới của cuộc đời,mong oăn iu luôn luôn yêu đời,mạnh khoẻ và vững vàng để vượt qua những ngày không như ý,để gặt hái thật nhiều thành tựu và lưu giữ thật nhiều ký ức tươi đẹp trong hành trình du học của mình.Tuổi mới rực rỡ,toả sáng và thật cháy bỏng nhéee.Tui yêu bà ❤️‍🔥❤️‍🔥",
-        "image": "assets/images/custom/oanh-17.jpg",
+        "image": "assets/images/custom/oanh-12.jpg",
         "video": "",
         "caption": "♥"
       },
