@@ -36,16 +36,21 @@ window.DLOVE_TEMPLATES = [
         "assets/images/custom/oanh-4.jpg",
         "assets/images/custom/oanh-5.jpg",
         "assets/images/custom/oanh-6.jpg",
-        "assets/images/custom/oanh-1.jpg",
-        "assets/images/custom/oanh-2.jpg",
-        "assets/images/custom/oanh-3.jpg",
-        "assets/images/custom/oanh-4.jpg",
-        "assets/images/custom/oanh-5.jpg",
-        "assets/images/custom/oanh-6.jpg"
+        "assets/images/custom/oanh-7.jpg",
+        "assets/images/custom/oanh-8.jpg",
+        "assets/images/custom/oanh-9.jpg",
+        "assets/images/custom/oanh-10.jpg",
+        "assets/images/custom/oanh-11.jpg",
+        "assets/images/custom/oanh-12.jpg",
+        "assets/images/custom/oanh-13.jpg",
+        "assets/images/custom/oanh-14.jpg",
+        "assets/images/custom/oanh-15.jpg",
+        "assets/images/custom/oanh-16.jpg",
+        "assets/images/custom/oanh-17.jpg"
       ],
       "letter": {
         "text": "祝你生日快乐🎂🎈🎁！\n\nChúc mừng Oanh chính thức 18 tuổiiiiiii nhaaa,chúc oăn bước sang tuổi mới với thật nhiều niềm vui,may mắnn và những điều tốt đẹp nhấtt.Sang một chương mới của cuộc đời,mong oăn iu luôn luôn yêu đời,mạnh khoẻ và vững vàng để vượt qua những ngày không như ý,để gặt hái thật nhiều thành tựu và lưu giữ thật nhiều ký ức tươi đẹp trong hành trình du học của mình.Tuổi mới rực rỡ,toả sáng và thật cháy bỏng nhéee.Tui yêu bà ❤️‍🔥❤️‍🔥",
-        "image": "assets/images/custom/oanh-4.jpg",
+        "image": "assets/images/custom/oanh-17.jpg",
         "video": "",
         "caption": "♥"
       },
