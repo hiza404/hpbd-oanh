@@ -683,8 +683,9 @@
         var rawPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
         var slugMatch = rawPath.match(/^\/([a-z0-9](?:[a-z0-9-]{1,28}[a-z0-9])?)$/i);
         // Loại reserved keyword (không match nhầm các path hệ thống)
-        var slugReserved = new Set(['index', 'index.html', 'edit', 'config', 'preview', 'flower', 'simplelove', 'payment-success', 'payment-cancel', 'detect-devtools']);
-        var customSlug = (slugMatch && !slugReserved.has(slugMatch[1].toLowerCase())) ? slugMatch[1].toLowerCase() : '';
+        var slugReserved = new Set(['index', 'index.html', 'edit', 'config', 'preview', 'flower', 'simplelove', 'payment-success', 'payment-cancel', 'detect-devtools', 'hpbd-oanh']);
+        var isGithubPages = /\.github\.io$/i.test(window.location.hostname || '');
+        var customSlug = (!isGithubPages && slugMatch && !slugReserved.has(slugMatch[1].toLowerCase())) ? slugMatch[1].toLowerCase() : '';
 
         if (customSlug) {
             const API_BY_SLUG = 'https://apiv2.deargift.online/api/v2/access/by-slug/womenday';
