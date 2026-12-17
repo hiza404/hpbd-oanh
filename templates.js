@@ -12,8 +12,8 @@ window.DLOVE_TEMPLATES = [
     "description": "Deargift - Phù hợp cho mọi ngày lễ, ví dụ như Quốc tế thiếu nhi 1/6, Quốc tế Phụ Nữ, Sinh nhật, kỉ niệm... ",
     "thumbnail": "assets/images/templates/womenday.png",
     "config": {
-      "appTitle": "Trung Thu - Sinh Nhật - Kỉ Niệm",
-      "appIcon": "assets/images/icons/couple.png",
+      "appTitle": "Oanh snvv 🎂",
+      "appIcon": "assets/images/custom/birthday-cake.png",
       "enableWebsiteInfo": false,
       "enablePasscode": false,
       "enableMorphEffect": true,
